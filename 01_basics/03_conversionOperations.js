@@ -1,3 +1,9 @@
+/*
+=====================================
+=============Conversions==============
+=====================================
+*/
+
 score = "33";
 
 console.log(typeof score);  // both perform the same function of checking the type of variable
@@ -19,7 +25,7 @@ console.log("=====")
 
 scoreB = null;
 
-console.log(typeof scoreB); // returns "object"
+console.log(typeof scoreB);
 let valueInNumberB = Number(scoreB); // converts null to number
 console.log(typeof valueInNumberB); // returns "number"
 console.log(valueInNumberB); // returns 0
@@ -43,9 +49,11 @@ console.log("=====")
 
 // the Number() function is used to convert a value to a number.
 
-let isLoggedIn = "0";
+let isLoggedIn = "";
 let booleanIsLoggedIn = Boolean(isLoggedIn); // converts data value to boolean
 console.log(booleanIsLoggedIn);
+console.log(typeof booleanIsLoggedIn);
+console.log("=====")
 
 /*
 for empty string, null, undefined, 0, NaN => returns false
@@ -54,6 +62,91 @@ for any other value => returns true
 
 let someNumber = 45;
 
+console.log(someNumber)
 let stringNumber = String(someNumber) // converts to a string value
 console.log(stringNumber)
 console.log(typeof stringNumber)
+
+// the String() function is used to convert a value to a string.
+
+console.log("*=====*=====*=====*=====*=====*")
+
+/*
+=====================================
+=============Operations==============
+=====================================
+*/
+
+let value = 3
+
+let negValue = -value;
+console.log(negValue);
+
+// console.log(2+2) // addition
+// console.log(2-2) // subtraction
+// console.log(2*2) // multiplication
+// console.log(2**2) // power
+// console.log(2/3) // division
+// console.log(2%3) // remainder after division
+
+console.log("=====")
+
+let str1 = "Hello "
+let str2 = "All"
+
+str3 = str1 + str2 // concatenation of strings
+console.log(str3)
+
+console.log(1 + "2")
+console.log("1" + 2)
+console.log("1" + "2")
+console.log("1" + 2 + 3) // left to right evaluation
+console.log(1 + 2 + "3") // if starting with a number it adds till a string comes up then it concatenates the rest of the values
+console.log(1 + 2 + "3" + 1 + 2 + "4")
+
+console.log( ((3 + 4) * 5) % 3) // ensure use of parentheses for code readability
+
+console.log("=====")
+
+console.log(true) //returns true
+console.log(+true) // converts boolean to number (1 for true and 0 for false)
+console.log(+"") // converts string "" to number (0)
+console.log(+"2") // converts string "2" to number (2)
+
+//works only as a prefix not as a suffix
+
+console.log("=====")
+
+let num1, num2, num3
+num1 = num2 = num3 = 2 + 2
+
+let gameCounter = 100
+gameCounter++ // increments the value of gameCounter by 1
+// ++gameCounter has the same effect as above
+console.log(gameCounter)
+
+// Suffix increment operator (x++) returns the value before incrementing
+
+let x = 3;
+const y = x++; // x is 4; y is 3
+console.log(x)
+console.log(y)
+
+let x2 = 3n; // BigInt type, suffixing with n indicates to JS that it is a BigInt
+const y2 = x2++; // x2 is 4n; y2 is 3n
+console.log(x2)
+console.log(y2)
+
+// Prefix increment operator (++x) returns the value after incrementing
+
+let x3 = 3;
+const y3 = ++x3; // x is 4; y is 4
+console.log(x3)
+console.log(y3)
+
+let x4 = 3n; // BigInt type
+const y4 = ++x4; // x4 is 4n; y4 is 4n
+console.log(x4)
+console.log(y4)
+
+console.log("*=====*=====*=====*=====*=====*")
