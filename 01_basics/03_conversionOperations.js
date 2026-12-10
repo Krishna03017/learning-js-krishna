@@ -151,8 +151,8 @@ console.log(x4)
 console.log(y4)
 
 // let gameCounter = 100
-// gameCounter++ // increments the value of gameCounter by 1
-// // ++gameCounter has the same effect as above
+// gameCounter-- // decrements the value of gameCounter by 1
+// // --gameCounter has the same effect as above
 // console.log(gameCounter)
 
 // // Suffix decrement operator (x--) returns the value before decrementing
