@@ -22,7 +22,7 @@ console.log(newString)
 const anotherString = gameName.slice( 0, 4 ) // returns the substring from index 0 to index 3 (not including 4)
 console.log(anotherString)
 
-// alternatively we could have also written (-8 , -4) instead of (0, 4) in the above slice method, as it will also give the same result
+// alternatively we could have also written (-10 , -7) instead of (0, 4) in the above slice method, as it will also give the same result
 // the index in the normal way generally starts from 0 but when we use reverse index (negative) it counts from -1 instead of -0
 
 const newStringOne = "    huang      "
