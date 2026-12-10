@@ -112,6 +112,7 @@ console.log(true) //returns true
 console.log(+true) // converts boolean to number (1 for true and 0 for false)
 console.log(+"") // converts string "" to number (0)
 console.log(+"2") // converts string "2" to number (2)
+// In case of a letters inside the string it will return NaN
 
 //works only as a prefix not as a suffix
 
