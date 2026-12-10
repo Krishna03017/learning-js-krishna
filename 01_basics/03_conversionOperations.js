@@ -150,4 +150,33 @@ const y4 = ++x4; // x4 is 4n; y4 is 4n
 console.log(x4)
 console.log(y4)
 
+// let gameCounter = 100
+// gameCounter++ // increments the value of gameCounter by 1
+// // ++gameCounter has the same effect as above
+// console.log(gameCounter)
+
+// // Suffix decrement operator (x--) returns the value before decrementing
+
+// let x = 3;
+// const y = x--; // x is 2; y is 3
+// console.log(x)
+// console.log(y)
+
+// let x2 = 3n; // BigInt type, suffixing with n indicates to JS that it is a BigInt
+// const y2 = x2--; // x2 is 2n; y2 is 3n
+// console.log(x2)
+// console.log(y2)
+
+// // Prefix decrement operator (--x) returns the value after decrementing
+
+// let x3 = 3;
+// const y3 = --x3; // x is 2; y is 2
+// console.log(x3)
+// console.log(y3)
+
+// let x4 = 3n; // BigInt type
+// const y4 = --x4; // x4 is 2n; y4 is 2n
+// console.log(x4)
+// console.log(y4)
+
 console.log("*=====*=====*=====*=====*=====*")
