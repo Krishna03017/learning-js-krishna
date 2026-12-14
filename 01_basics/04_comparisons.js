@@ -23,11 +23,11 @@ console.log("=====")
 console.log(undefined > 0) 
 console.log(undefined == 0) 
 console.log(undefined < 0)
-console.log(undefined >= 0) // did not convert undefined to number in any of the cases, so all comparisons return false
+console.log(undefined >= 0) // did not convert undefined to a number in any of the cases, so all comparisons return false
 
 console.log("=====")
 
 console.log("2" == 2)
 // converts string "2" to number 2 and then compares
 console.log("2" === 2)
-//does not convert the string to number as it is also checking if they are the same string
+// does not convert the string to number as it is also checking if they are the same data type

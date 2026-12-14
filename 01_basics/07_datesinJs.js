@@ -3,10 +3,10 @@
 let myDate = new Date() // Date type assigned to myDate
 console.log(myDate.toString()) // shows something like [Fri Dec 11 2026 15:53:24 GMT+0530 (India Standard Time)]
 console.log(myDate.toDateString())
-// gives date in format (Day Month Date YYYY) day and moth and 3 lettered and date in numeric like 12, 25 or such
-console.log(myDate.toLocaleString()) // gives date and time in format as (dd/mm/yyy, hh:mm:ss am/pm)
+// gives date in format (Day Month Date YYYY) day and month is 3 lettered and date is numeric like 12, 25 or such
+console.log(myDate.toLocaleString()) // gives date and time in format as (dd/mm/yyy, hh:min:ss am/pm)
 
-console.log(typeof myDate) // is an object
+console.log(typeof myDate) // here the myDate is an object
 
 console.log("==============================")
 
@@ -23,9 +23,9 @@ console.log(Math.floor(myCreatedDate.getTime()/1000)) //converting to seconds fr
 
 let newDate = new Date()
 console.log(newDate)
-console.log(newDate.getMonth() + 1) // gives the month
+console.log(newDate.getMonth() + 1) // gives the month (in numeric form)
 console.log(newDate.getDay()); // gives the day (in numeric form)
 
 console.log(newDate.toLocaleString('default', {
-    weekday: "long" // gives the weekday in textual format full form
+    weekday: "long" // gives the weekday in textual format --full form--
 }))
