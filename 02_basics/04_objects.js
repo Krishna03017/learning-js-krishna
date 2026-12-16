@@ -61,3 +61,28 @@ console.log(Object.values(forestUser)) // Shows only the values
 console.log(Object.entries(forestUser)) // Shows both the values and data/keys
 
 console.log(forestUser.hasOwnProperty('isLoggedIn')) // Checks  whether the object has a particular key/property
+
+const course = {
+    coursename: "JS with chai",
+    price: "999",
+    courseInstructor: "Dolly Chaiwala"
+}
+
+const {courseInstructor: instructor} = course
+
+console.log(course.courseInstructor)
+console.log(instructor)
+
+// {
+//     "name": "Krishna",
+//     "courseName": "JS with chai",
+//     "price": "free"
+// }
+// Basically the same as an object but JSON do not have names
+// JSON can also be made using array instead of objects
+
+[
+    {},
+    {},
+    {}
+]
