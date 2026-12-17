@@ -57,3 +57,24 @@ console.log(loginUserMessage()) // this returns --undefined just logged in--
 
 console.log(loginMessage("kanu")) // Since a valule is entered it will overwrite the default
 console.log(loginMessage())
+
+console.log("====================")
+
+function calculateCartPrice(val1, val2, ...num1){
+    return num1
+}
+
+console.log(calculateCartPrice(200, 300, 500, 2000))
+
+console.log("====================")
+
+const user = {
+    username: "krishna",
+    price: 99
+}
+
+function handleObject(anyObject){
+    console.log(`Username is ${anyObject.username} and price is ${anyObject.price}`)
+}
+
+handleObject(user)
